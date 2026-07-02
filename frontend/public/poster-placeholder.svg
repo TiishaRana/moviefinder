@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="750" viewBox="0 0 500 750" role="img" aria-label="Poster placeholder">
+  <rect width="500" height="750" fill="#11131a"/>
+  <rect x="56" y="58" width="388" height="634" rx="20" fill="#1c202b" stroke="#303646" stroke-width="4"/>
+  <circle cx="250" cy="330" r="70" fill="#2d3443"/>
+  <path d="M225 290v80l70-40-70-40z" fill="#e11d48"/>
+  <text x="250" y="470" text-anchor="middle" fill="#94a3b8" font-family="Arial, sans-serif" font-size="30">MovieFinder</text>
+</svg>
